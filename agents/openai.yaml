@@ -1,0 +1,4 @@
+interface:
+  display_name: "飞书多维表格增量同步"
+  short_description: "按核对字段把一组或多组飞书原数据表安全增量追加到目标表"
+  default_prompt: "使用 $feishu-base-pair-incremental-sync 先预演这组飞书多维表格的增量同步。"
